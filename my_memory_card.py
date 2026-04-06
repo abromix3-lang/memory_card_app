@@ -1,3 +1,8 @@
+
+print("hiiiiiiiiiiiii")
+
+
+
 # === Імпорт потрібних класів із бібліотеки PyQt5 ===
 from PyQt5.QtCore import Qt                             # Модуль із константами, наприклад для вирівнювання (AlignCenter)
 from PyQt5.QtWidgets import (QApplication, QWidget,      # Основні класи для GUI
